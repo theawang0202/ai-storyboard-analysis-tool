@@ -1,0 +1,11 @@
+openai
+python-dotenv
+openai-whisper
+Pillow
+openpyxl
+
+# Optional. If installed, scene detection uses PySceneDetect before falling back to FFmpeg.
+scenedetect
+
+# Optional UI prototype. The default local UI does not require Streamlit.
+streamlit

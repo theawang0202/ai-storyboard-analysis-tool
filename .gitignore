@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.pyc
+*.log
+.env
+.env.txt
+ffmpeg.exe
+ffprobe.exe
+videos/*
+!videos/.gitkeep
+outputs/*
+!outputs/.gitkeep
+analysis_*/
+assets/icon_candidates/
